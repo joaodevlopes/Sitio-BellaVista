@@ -1,26 +1,48 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Navbar } from "@/components/Navbar";
+import { Hero } from "@/components/Hero";
+import { About } from "@/components/About";
+import { Spaces } from "@/components/Spaces";
+import { Gallery } from "@/components/Gallery";
+import { Pricing } from "@/components/Pricing";
+import { Faq } from "@/components/Faq";
+import { Location } from "@/components/Location";
+import { Footer } from "@/components/Footer";
 
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Brell House — Gastronomia, Drinks e Eventos em São Paulo" },
+      {
+        name: "description",
+        content:
+          "Brell House: espaço para eventos em São Paulo. Restaurante, bar e salões privativos para casamentos, jantares e celebrações inesquecíveis.",
+      },
+      { property: "og:title", content: "Brell House — Espaço para Eventos em São Paulo" },
+      {
+        property: "og:description",
+        content:
+          "Restaurante, bar e salões privativos no coração de São Paulo. Reserve sua experiência.",
+      },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. For sites with multiple pages (About, Services, Contact, etc.),
-// create separate route files (about.tsx, services.tsx, contact.tsx) — don't put all pages in this file.
-function PlaceholderIndex() {
+function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="dark min-h-screen bg-background text-foreground">
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Spaces />
+        <Gallery />
+        <Pricing />
+        <Faq />
+        <Location />
+      </main>
+      <Footer />
     </div>
   );
-}
-
-function Index() {
-  return <PlaceholderIndex />;
 }
