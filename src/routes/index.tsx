@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Toaster } from "@/components/ui/sonner";
+import { SmoothScroll } from "@/components/SmoothScroll";
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
@@ -6,23 +8,24 @@ import { Spaces } from "@/components/Spaces";
 import { Gallery } from "@/components/Gallery";
 import { Pricing } from "@/components/Pricing";
 import { Faq } from "@/components/Faq";
+import { Contact } from "@/components/Contact";
 import { Location } from "@/components/Location";
 import { Footer } from "@/components/Footer";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Brell House — Gastronomia, Drinks e Eventos em São Paulo" },
+      { title: "Sítio Bellavista — Espaço para Eventos em Atibaia, SP" },
       {
         name: "description",
         content:
-          "Brell House: espaço para eventos em São Paulo. Restaurante, bar e salões privativos para casamentos, jantares e celebrações inesquecíveis.",
+          "Sítio para casamentos, aniversários e eventos corporativos em Atibaia, SP. Salão, deck da piscina, cerimônia ao ar livre e suíte de apoio.",
       },
-      { property: "og:title", content: "Brell House — Espaço para Eventos em São Paulo" },
+      { property: "og:title", content: "Sítio Bellavista — Espaço para Eventos em Atibaia" },
       {
         property: "og:description",
         content:
-          "Restaurante, bar e salões privativos no coração de São Paulo. Reserve sua experiência.",
+          "Celebre momentos inesquecíveis em meio à natureza. Solicite seu orçamento pelo WhatsApp.",
       },
     ],
   }),
@@ -31,7 +34,8 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <div className="dark min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-background text-foreground">
+      <SmoothScroll />
       <Navbar />
       <main>
         <Hero />
@@ -40,9 +44,11 @@ function Index() {
         <Gallery />
         <Pricing />
         <Faq />
+        <Contact />
         <Location />
       </main>
       <Footer />
+      <Toaster richColors position="top-center" />
     </div>
   );
 }

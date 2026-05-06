@@ -1,30 +1,19 @@
 import { motion } from "framer-motion";
 import { MapPin, Phone, Mail, Clock, ExternalLink } from "lucide-react";
 
-const mapStyle = encodeURIComponent(
-  JSON.stringify([
-    { elementType: "geometry", stylers: [{ color: "#0a0a0a" }] },
-    { elementType: "labels.text.stroke", stylers: [{ color: "#0a0a0a" }] },
-    { elementType: "labels.text.fill", stylers: [{ color: "#a08a5b" }] },
-    { featureType: "road", stylers: [{ color: "#1a1a1a" }] },
-    { featureType: "water", stylers: [{ color: "#050505" }] },
-    { featureType: "poi", stylers: [{ visibility: "off" }] },
-  ]),
-);
-
 export function Location() {
-  const address = "Av. Paulista, 1578 - São Paulo, SP";
+  const address = "Estrada do Sítio, km 12 - Atibaia, SP";
   const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
 
   return (
     <section id="localizacao" className="relative py-32 lg:py-44 border-t border-border">
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
         <div className="max-w-2xl mb-16">
-          <p className="text-gold text-xs uppercase tracking-[0.4em] mb-4">Encontre-nos</p>
+          <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-4">Encontre-nos</p>
           <h2 className="font-display text-5xl lg:text-7xl leading-none">
-            Visite a
+            Visite o
             <br />
-            <em className="font-light text-gold">casa.</em>
+            <em className="text-moss">sítio.</em>
           </h2>
         </div>
 
@@ -37,13 +26,13 @@ export function Location() {
             className="lg:col-span-4 space-y-8"
           >
             {[
-              { icon: MapPin, title: "Endereço", lines: ["Av. Paulista, 1578", "São Paulo, SP"] },
-              { icon: Clock, title: "Horários", lines: ["Ter–Qui · 18h–00h", "Sex–Sáb · 18h–02h"] },
-              { icon: Phone, title: "Telefone", lines: ["+55 (11) 4000-1234"] },
-              { icon: Mail, title: "Reservas", lines: ["reservas@brellhouse.com.br"] },
+              { icon: MapPin, title: "Endereço", lines: ["Estrada do Sítio, km 12", "Atibaia, SP"] },
+              { icon: Clock, title: "Visitas", lines: ["Seg–Sáb · 9h–17h", "Agendamento prévio"] },
+              { icon: Phone, title: "WhatsApp", lines: ["+55 (11) 99000-1234"] },
+              { icon: Mail, title: "E-mail", lines: ["contato@sitiobellavista.com.br"] },
             ].map((b) => (
               <div key={b.title} className="flex gap-4">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center border border-gold/40 text-gold">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center border border-moss/40 text-moss">
                   <b.icon size={16} />
                 </span>
                 <div>
@@ -61,7 +50,7 @@ export function Location() {
               href={mapsLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 mt-4 px-6 py-3 bg-gold text-background text-xs uppercase tracking-[0.25em] hover:bg-gold-soft transition-colors"
+              className="inline-flex items-center gap-3 mt-4 px-6 py-3 bg-moss text-cream text-xs uppercase tracking-[0.25em] hover:bg-terracotta transition-colors"
             >
               Abrir no Google Maps
               <ExternalLink size={14} />
@@ -76,18 +65,14 @@ export function Location() {
             className="lg:col-span-8 relative aspect-[4/3] lg:aspect-auto lg:min-h-[520px] overflow-hidden border border-border"
           >
             <iframe
-              title="Mapa Brell House"
-              src={`https://maps.google.com/maps?q=${encodeURIComponent(address)}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
+              title="Mapa do Sítio"
+              src={`https://maps.google.com/maps?q=${encodeURIComponent(address)}&t=&z=13&ie=UTF8&iwloc=&output=embed`}
               className="absolute inset-0 h-full w-full"
-              style={{
-                filter: "grayscale(1) invert(0.92) contrast(0.85) hue-rotate(180deg)",
-              }}
+              style={{ filter: "grayscale(0.4) sepia(0.15) contrast(0.95) saturate(0.85)" }}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
-            <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-gold/20" />
-            {/* unused style ref to satisfy no-unused */}
-            <span className="hidden">{mapStyle}</span>
+            <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-moss/20" />
           </motion.div>
         </div>
       </div>

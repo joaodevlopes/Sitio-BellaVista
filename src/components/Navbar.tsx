@@ -6,7 +6,7 @@ const links = [
   { id: "sobre", label: "Sobre" },
   { id: "espacos", label: "Espaços" },
   { id: "galeria", label: "Galeria" },
-  { id: "precos", label: "Preços" },
+  { id: "precos", label: "Pacotes" },
   { id: "faq", label: "FAQ" },
   { id: "localizacao", label: "Localização" },
 ];
@@ -26,20 +26,20 @@ export function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled
-          ? "bg-background/85 backdrop-blur-xl border-b border-border"
+          ? "bg-background/90 backdrop-blur-xl border-b border-border"
           : "bg-transparent"
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-12">
-        <a href="#home" className="font-display text-xl tracking-widest uppercase">
-          Brell <span className="text-gold">House</span>
+        <a href="#home" className="font-display text-2xl tracking-wide">
+          Sítio <span className="text-moss italic">Bellavista</span>
         </a>
-        <ul className="hidden lg:flex items-center gap-9 text-[13px] uppercase tracking-[0.18em] font-body">
+        <ul className="hidden lg:flex items-center gap-9 text-[12px] uppercase tracking-[0.2em] font-body">
           {links.map((l) => (
             <li key={l.id}>
               <a
                 href={`#${l.id}`}
-                className="relative text-foreground/80 hover:text-gold transition-colors after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-px after:w-0 after:bg-gold after:transition-all hover:after:w-full"
+                className="relative text-foreground/75 hover:text-moss transition-colors after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-px after:w-0 after:bg-moss after:transition-all hover:after:w-full"
               >
                 {l.label}
               </a>
@@ -47,10 +47,10 @@ export function Navbar() {
           ))}
         </ul>
         <a
-          href="#localizacao"
-          className="hidden lg:inline-flex items-center px-5 py-2.5 border border-gold text-gold text-xs uppercase tracking-[0.2em] hover:bg-gold hover:text-background transition-all"
+          href="#contato"
+          className="hidden lg:inline-flex items-center px-5 py-2.5 bg-moss text-cream text-xs uppercase tracking-[0.2em] hover:bg-terracotta transition-all"
         >
-          Reservar
+          Pedir Orçamento
         </a>
         <button
           aria-label="Menu"
@@ -68,12 +68,21 @@ export function Navbar() {
                 <a
                   href={`#${l.id}`}
                   onClick={() => setOpen(false)}
-                  className="block py-2 text-foreground/80 hover:text-gold"
+                  className="block py-2 text-foreground/80 hover:text-moss"
                 >
                   {l.label}
                 </a>
               </li>
             ))}
+            <li>
+              <a
+                href="#contato"
+                onClick={() => setOpen(false)}
+                className="block mt-2 text-center bg-moss text-cream py-3 uppercase tracking-[0.2em] text-xs"
+              >
+                Pedir Orçamento
+              </a>
+            </li>
           </ul>
         </div>
       )}

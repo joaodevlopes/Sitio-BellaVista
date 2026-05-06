@@ -5,7 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-display: "Faculty Glyphic", serif;
+  --font-display: "Playfair Display", serif;
   --font-body: "Libre Franklin", sans-serif;
 
   --radius-sm: calc(var(--radius) - 4px);
@@ -32,42 +32,47 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --color-gold: var(--gold);
-  --color-gold-soft: var(--gold-soft);
+  --color-moss: var(--moss);
+  --color-moss-soft: var(--moss-soft);
+  --color-terracotta: var(--terracotta);
+  --color-wood: var(--wood);
+  --color-cream: var(--cream);
 }
 
 :root {
   --radius: 0.5rem;
-  --background: oklch(0.13 0 0);          /* #0a0a0a */
-  --foreground: oklch(0.985 0 0);         /* #fcfcfc */
-  --card: oklch(0.16 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.16 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.13 0 0);
-  --secondary: oklch(0.2 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.2 0 0);
-  --muted-foreground: oklch(0.7 0 0);
-  --accent: oklch(0.82 0.09 84);          /* soft gold */
-  --accent-foreground: oklch(0.13 0 0);
-  --destructive: oklch(0.6 0.21 27);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 12%);
-  --ring: oklch(0.82 0.09 84);
-  --gold: oklch(0.82 0.09 84);
-  --gold-soft: oklch(0.72 0.08 80);
-}
+  /* Off-white / cream */
+  --background: oklch(0.985 0.008 85);     /* #FDFBF7 */
+  --foreground: oklch(0.25 0.015 110);     /* deep moss-ish ink */
+  --card: oklch(0.97 0.012 85);
+  --card-foreground: oklch(0.25 0.015 110);
+  --popover: oklch(0.985 0.008 85);
+  --popover-foreground: oklch(0.25 0.015 110);
+  --primary: oklch(0.42 0.04 145);          /* moss green */
+  --primary-foreground: oklch(0.985 0.008 85);
+  --secondary: oklch(0.93 0.015 80);
+  --secondary-foreground: oklch(0.25 0.015 110);
+  --muted: oklch(0.93 0.015 80);
+  --muted-foreground: oklch(0.45 0.02 110);
+  --accent: oklch(0.62 0.13 45);            /* terracotta */
+  --accent-foreground: oklch(0.985 0.008 85);
+  --destructive: oklch(0.55 0.21 27);
+  --destructive-foreground: oklch(0.985 0.008 85);
+  --border: oklch(0.25 0.02 110 / 12%);
+  --input: oklch(0.25 0.02 110 / 18%);
+  --ring: oklch(0.42 0.04 145);
 
-.dark { color-scheme: dark; }
+  --moss: oklch(0.42 0.04 145);             /* #4A5D4E */
+  --moss-soft: oklch(0.55 0.04 140);
+  --terracotta: oklch(0.62 0.13 45);        /* warm terracotta */
+  --wood: oklch(0.65 0.07 60);              /* light wood */
+  --cream: oklch(0.985 0.008 85);
+}
 
 @layer base {
   * { border-color: var(--color-border); }
-  html { scroll-behavior: smooth; }
+  html, body { background-color: var(--color-background); }
   body {
-    background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-body);
     -webkit-font-smoothing: antialiased;
@@ -76,23 +81,28 @@
   }
   h1, h2, h3, h4 {
     font-family: var(--font-display);
-    font-weight: 400;
-    letter-spacing: -0.01em;
+    font-weight: 500;
+    letter-spacing: -0.015em;
   }
 }
 
 @layer utilities {
   .font-display { font-family: var(--font-display); }
   .font-body { font-family: var(--font-body); }
-  .text-gold { color: var(--gold); }
-  .bg-gold { background-color: var(--gold); }
-  .border-gold { border-color: var(--gold); }
-  .gradient-fade-b {
-    background-image: linear-gradient(to bottom, transparent, var(--background));
-  }
-  .gradient-fade-t {
-    background-image: linear-gradient(to top, transparent, var(--background));
-  }
+  .text-moss { color: var(--moss); }
+  .text-terracotta { color: var(--terracotta); }
+  .text-wood { color: var(--wood); }
+  .bg-moss { background-color: var(--moss); }
+  .bg-terracotta { background-color: var(--terracotta); }
+  .bg-cream { background-color: var(--cream); }
+  .border-moss { border-color: var(--moss); }
+  .border-terracotta { border-color: var(--terracotta); }
   .hide-scrollbar::-webkit-scrollbar { display: none; }
   .hide-scrollbar { scrollbar-width: none; }
 }
+
+/* Lenis smooth scroll */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }

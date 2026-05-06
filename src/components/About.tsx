@@ -13,31 +13,28 @@ export function About() {
           transition={{ duration: 0.9 }}
           className="lg:col-span-6"
         >
-          <p className="text-gold text-xs uppercase tracking-[0.4em] mb-6">
-            Sobre a casa
+          <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-6">
+            Nossa história
           </p>
-          <h2 className="font-display text-5xl lg:text-7xl leading-[0.95] mb-8">
-            Uma <em className="font-light text-gold">tradição</em>
-            <br />
-            reinterpretada.
+          <h2 className="font-display text-5xl lg:text-7xl leading-[1] mb-8">
+            Um refúgio que <em className="text-moss">acolhe</em> cada celebração.
           </h2>
-          <p className="text-foreground/70 text-lg leading-relaxed mb-6 max-w-xl">
-            Brell House nasceu da vontade de unir o conforto de uma casa antiga ao
-            requinte da gastronomia contemporânea. Cada detalhe — da iluminação
-            calorosa à curadoria de vinhos — foi pensado para acolher.
+          <p className="text-foreground/75 text-lg leading-relaxed mb-6 max-w-xl">
+            Entre jardins generosos e o som da natureza, nosso sítio foi pensado
+            para receber suas pessoas favoritas com simplicidade e elegância.
           </p>
           <p className="text-foreground/60 leading-relaxed max-w-xl">
-            Localizada em um edifício histórico, a casa abriga restaurante, bar e
-            espaços privativos para encontros memoráveis ao longo de todo o ano.
+            Há mais de uma década, criamos cenários de luz natural, madeira e
+            verde — onde cada detalhe respira tranquilidade.
           </p>
           <div className="mt-12 grid grid-cols-3 gap-6 border-t border-border pt-10">
             {[
               { v: "12", l: "Anos" },
               { v: "4", l: "Ambientes" },
-              { v: "200+", l: "Eventos/ano" },
+              { v: "300+", l: "Eventos" },
             ].map((s) => (
               <div key={s.l}>
-                <div className="font-display text-4xl lg:text-5xl text-gold">
+                <div className="font-display text-4xl lg:text-5xl text-moss">
                   {s.v}
                 </div>
                 <div className="text-xs uppercase tracking-[0.2em] text-foreground/60 mt-2">
@@ -52,15 +49,15 @@ export function About() {
           <Parallax range={[-3, 6]} className="aspect-[4/5] rounded-sm">
             <img
               src={about}
-              alt="Interior da Brell House"
+              alt="Casa rústica do sítio entre vegetação"
               loading="lazy"
-              width={1280}
-              height={1600}
+              width={1080}
+              height={1920}
               className="h-[115%] w-full object-cover"
             />
           </Parallax>
-          <div className="absolute -bottom-6 -left-6 hidden lg:block bg-background border border-gold/40 px-6 py-4">
-            <p className="font-display text-gold tracking-widest text-sm">EST. 2013</p>
+          <div className="absolute -bottom-6 -left-6 hidden lg:block bg-cream border border-moss/30 px-6 py-4 shadow-sm">
+            <p className="font-display italic text-moss text-lg">desde 2013</p>
           </div>
         </div>
       </div>
