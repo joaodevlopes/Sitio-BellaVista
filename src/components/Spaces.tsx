@@ -1,61 +1,60 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import bar from "@/assets/space-bar.jpg";
-import privateRoom from "@/assets/space-private.jpg";
-import terrace from "@/assets/space-terrace.jpg";
-import events from "@/assets/space-events.jpg";
+import salao from "@/assets/space-bar.jpg";
+import deck from "@/assets/space-private.jpg";
+import cerimonia from "@/assets/space-terrace.jpg";
+import suite from "@/assets/space-events.jpg";
 
 const spaces = [
   {
     n: "01",
-    name: "O Bar",
-    desc: "Coquetelaria autoral em ambiente íntimo, com música ao vivo nas sextas.",
-    img: bar,
+    name: "Salão Principal",
+    desc: "Pé-direito alto, vigas de madeira e janelões para o jardim — perfeito para receber até 200 convidados.",
+    img: salao,
   },
   {
     n: "02",
-    name: "Sala Privativa",
-    desc: "Lustres em cristal e mesa para 16 — perfeita para jantares fechados.",
-    img: privateRoom,
+    name: "Deck da Piscina",
+    desc: "Área lounge com piscina de borda infinita e vista para a serra. Ideal para coquetéis ao entardecer.",
+    img: deck,
   },
   {
     n: "03",
-    name: "Terraço",
-    desc: "Jardim suspenso sob luzes pendentes, aberto durante toda a noite.",
-    img: terrace,
+    name: "Área da Cerimônia",
+    desc: "Altar natural sob a copa da árvore centenária, com luz dourada filtrada pelas folhas.",
+    img: cerimonia,
   },
   {
     n: "04",
-    name: "Salão de Eventos",
-    desc: "Pé-direito alto e estrutura completa para casamentos e celebrações.",
-    img: events,
+    name: "Suíte de Apoio",
+    desc: "Espaço reservado para os noivos e aniversariantes, com conforto, privacidade e vista para o jardim.",
+    img: suite,
   },
 ];
 
 export function Spaces() {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref });
-  // horizontal scroll
   const x = useTransform(scrollYProgress, [0, 1], ["0%", "-72%"]);
 
   return (
-    <section id="espacos" ref={ref} className="relative h-[400vh]">
+    <section id="espacos" ref={ref} className="relative h-[400vh] bg-secondary/40">
       <div className="sticky top-0 h-screen overflow-hidden flex flex-col justify-center">
         <div className="mx-auto max-w-7xl w-full px-6 lg:px-12 mb-10">
           <div className="flex items-end justify-between flex-wrap gap-4">
             <div>
-              <p className="text-gold text-xs uppercase tracking-[0.4em] mb-4">
+              <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-4">
                 Nossos espaços
               </p>
               <h2 className="font-display text-5xl lg:text-7xl leading-none">
                 Quatro ambientes,
                 <br />
-                <em className="font-light text-gold">uma só</em> assinatura.
+                <em className="text-moss">uma só</em> história.
               </h2>
             </div>
-            <p className="text-foreground/50 text-sm hidden md:block max-w-xs">
+            <p className="text-foreground/55 text-sm hidden md:block max-w-xs">
               Role para descobrir cada cenário —
-              <span className="text-gold"> arraste o tempo</span>.
+              <span className="text-moss"> arraste o tempo</span>.
             </p>
           </div>
         </div>
@@ -70,18 +69,18 @@ export function Spaces() {
                 src={s.img}
                 alt={s.name}
                 loading="lazy"
-                width={1280}
-                height={1600}
+                width={1080}
+                height={1350}
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1.4s] ease-out group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-transparent" />
-              <div className="absolute inset-0 p-8 lg:p-10 flex flex-col justify-between">
-                <span className="font-display text-gold text-sm tracking-[0.3em]">
+              <div className="absolute inset-0 bg-gradient-to-t from-foreground/85 via-foreground/20 to-transparent" />
+              <div className="absolute inset-0 p-8 lg:p-10 flex flex-col justify-between text-cream">
+                <span className="font-display text-cream/90 text-sm tracking-[0.3em]">
                   {s.n}
                 </span>
                 <div>
                   <h3 className="font-display text-3xl lg:text-4xl mb-3">{s.name}</h3>
-                  <p className="text-foreground/70 max-w-sm leading-relaxed">{s.desc}</p>
+                  <p className="text-cream/80 max-w-sm leading-relaxed">{s.desc}</p>
                 </div>
               </div>
             </article>

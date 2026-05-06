@@ -29,8 +29,8 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Brell House — Gastronomia, Drinks e Eventos" },
-      { name: "description", content: "Espaço de luxo para eventos, jantares e celebrações em São Paulo." },
+      { title: "Sítio Bellavista — Espaço para Eventos em Atibaia, SP" },
+      { name: "description", content: "Sítio para casamentos, aniversários e eventos corporativos em Atibaia, SP." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -40,7 +40,7 @@ export const Route = createRootRoute({
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Libre+Franklin:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Libre+Franklin:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap",
       },
     ],
   }),
