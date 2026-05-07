@@ -6,11 +6,11 @@ export function Location() {
   const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
 
   return (
-    <section id="localizacao" className="relative py-32 lg:py-44 border-t border-border">
+    <section id="localizacao" className="relative py-20 lg:py-44 border-t border-border">
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
         <div className="max-w-2xl mb-16">
           <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-4">Encontre-nos</p>
-          <h2 className="font-display text-5xl lg:text-7xl leading-none">
+          <h2 className="font-display text-4xl sm:text-5xl lg:text-7xl leading-none mt-2">
             Visite o
             <br />
             <em className="text-moss">sítio.</em>
@@ -28,7 +28,7 @@ export function Location() {
             {[
               { icon: MapPin, title: "Endereço", lines: ["Estrada do Sítio, km 12", "Atibaia, SP"] },
               { icon: Clock, title: "Visitas", lines: ["Seg–Sáb · 9h–17h", "Agendamento prévio"] },
-              { icon: Phone, title: "WhatsApp", lines: ["+55 (11) 99000-1234"] },
+              { icon: Phone, title: "WhatsApp", lines: ["+55 (31) 97134-5930"] },
               { icon: Mail, title: "E-mail", lines: ["contato@sitiobellavista.com.br"] },
             ].map((b) => (
               <div key={b.title} className="flex gap-4">

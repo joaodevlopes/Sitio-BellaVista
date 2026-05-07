@@ -31,7 +31,7 @@ const faqs = [
 
 export function Faq() {
   return (
-    <section id="faq" className="relative py-32 lg:py-44 border-t border-border">
+    <section id="faq" className="relative py-20 lg:py-44 border-t border-border">
       <div className="mx-auto max-w-5xl px-6 lg:px-12 grid lg:grid-cols-12 gap-12">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -41,7 +41,7 @@ export function Faq() {
           className="lg:col-span-5"
         >
           <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-4">Dúvidas</p>
-          <h2 className="font-display text-5xl lg:text-6xl leading-none">
+          <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-none mt-2">
             Antes de
             <br />
             <em className="text-moss">reservar.</em>

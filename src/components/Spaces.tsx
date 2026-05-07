@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useRef, useState, useEffect } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import salao from "@/assets/space-bar.jpg";
 import deck from "@/assets/space-private.jpg";
@@ -35,18 +35,35 @@ const spaces = [
 export function Spaces() {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref });
-  const x = useTransform(scrollYProgress, [0, 1], ["0%", "-72%"]);
+  const [distance, setDistance] = useState("-72vw");
+
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth < 640) {
+        setDistance("-285vw");
+      } else if (window.innerWidth < 1024) {
+        setDistance("-140vw");
+      } else {
+        setDistance("-72vw");
+      }
+    };
+    handleResize();
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
+  const x = useTransform(scrollYProgress, [0, 1], ["0vw", distance]);
 
   return (
     <section id="espacos" ref={ref} className="relative h-[400vh] bg-secondary/40">
-      <div className="sticky top-0 h-screen overflow-hidden flex flex-col justify-center">
-        <div className="mx-auto max-w-7xl w-full px-6 lg:px-12 mb-10">
+      <div className="sticky top-0 h-screen overflow-x-hidden flex flex-col justify-center lg:justify-center">
+        <div className="mx-auto max-w-7xl w-full px-6 lg:px-12 mb-8 mt-20 lg:mt-0">
           <div className="flex items-end justify-between flex-wrap gap-4">
             <div>
               <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-4">
                 Nossos espaços
               </p>
-              <h2 className="font-display text-5xl lg:text-7xl leading-none">
+              <h2 className="font-display text-4xl sm:text-5xl lg:text-7xl leading-[1.1] mt-2">
                 Quatro ambientes,
                 <br />
                 <em className="text-moss">uma só</em> história.
@@ -63,7 +80,7 @@ export function Spaces() {
           {spaces.map((s) => (
             <article
               key={s.n}
-              className="relative shrink-0 w-[78vw] sm:w-[55vw] lg:w-[38vw] aspect-[4/5] overflow-hidden group"
+              className="relative shrink-0 w-[85vw] sm:w-[55vw] lg:w-[38vw] aspect-[4/5] overflow-hidden group"
             >
               <img
                 src={s.img}

@@ -4,7 +4,7 @@ import { Parallax } from "./Parallax";
 
 export function About() {
   return (
-    <section id="sobre" className="relative py-32 lg:py-44">
+    <section id="sobre" className="relative py-20 lg:py-44">
       <div className="mx-auto max-w-7xl px-6 lg:px-12 grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
         <motion.div
           initial={{ opacity: 0, y: 40 }}
@@ -16,7 +16,7 @@ export function About() {
           <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-6">
             Nossa história
           </p>
-          <h2 className="font-display text-5xl lg:text-7xl leading-[1] mb-8">
+          <h2 className="font-display text-4xl sm:text-5xl lg:text-7xl leading-[1] mb-8">
             Um refúgio que <em className="text-moss">acolhe</em> cada celebração.
           </h2>
           <p className="text-foreground/75 text-lg leading-relaxed mb-6 max-w-xl">
@@ -34,10 +34,10 @@ export function About() {
               { v: "300+", l: "Eventos" },
             ].map((s) => (
               <div key={s.l}>
-                <div className="font-display text-4xl lg:text-5xl text-moss">
+                <div className="font-display text-3xl sm:text-4xl lg:text-5xl text-moss">
                   {s.v}
                 </div>
-                <div className="text-xs uppercase tracking-[0.2em] text-foreground/60 mt-2">
+                <div className="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-foreground/60 mt-2">
                   {s.l}
                 </div>
               </div>

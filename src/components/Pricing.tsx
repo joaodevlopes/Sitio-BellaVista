@@ -36,11 +36,11 @@ const plans = [
 
 export function Pricing() {
   return (
-    <section id="precos" className="relative py-32 lg:py-44 border-t border-border">
+    <section id="precos" className="relative py-20 lg:py-44 border-t border-border">
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
         <div className="max-w-2xl mb-20">
           <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-4">Pacotes</p>
-          <h2 className="font-display text-5xl lg:text-7xl leading-none">
+          <h2 className="font-display text-4xl sm:text-5xl lg:text-7xl leading-none mt-2">
             Experiências
             <br />
             <em className="text-moss">sob medida.</em>
@@ -78,7 +78,9 @@ export function Pricing() {
                 ))}
               </ul>
               <a
-                href="#contato"
+                href="https://wa.me/5531971345930?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20uma%20proposta."
+                target="_blank"
+                rel="noopener noreferrer"
                 className={`block text-center py-3 text-xs uppercase tracking-[0.25em] transition-all ${
                   p.featured
                     ? "bg-moss text-cream hover:bg-terracotta"

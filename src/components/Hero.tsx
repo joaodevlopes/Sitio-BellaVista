@@ -33,10 +33,10 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.1, delay: 0.55, ease: [0.22, 1, 0.36, 1] }}
-          className="font-display text-[12vw] leading-[0.95] sm:text-[8vw] lg:text-[6.8rem] text-foreground"
+          className="font-display text-[10vw] leading-[1] sm:text-[8vw] lg:text-[6.8rem] text-foreground"
         >
           Celebre momentos <br />
-          <em className="font-normal text-moss">inesquecíveis</em> em meio à natureza
+          <em className="font-normal text-moss">inesquecíveis</em><br className="sm:hidden" /> em meio à natureza
         </motion.h1>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -49,7 +49,9 @@ export function Hero() {
             ficam para sempre na memória.
           </p>
           <a
-            href="#contato"
+            href="https://wa.me/5531971345930?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento."
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-3 px-8 py-4 bg-moss text-cream text-xs uppercase tracking-[0.25em] hover:bg-terracotta transition-colors"
           >
             Pedir Orçamento

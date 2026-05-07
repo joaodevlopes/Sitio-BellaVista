@@ -27,19 +27,19 @@ export function Navbar() {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled
           ? "bg-background/90 backdrop-blur-xl border-b border-border"
-          : "bg-transparent"
+          : "bg-gradient-to-b from-background/80 via-background/40 to-transparent"
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-12">
-        <a href="#home" className="font-display text-2xl tracking-wide">
+        <a href="#home" className="font-display text-2xl tracking-wide drop-shadow-sm">
           Sítio <span className="text-moss italic">Bellavista</span>
         </a>
-        <ul className="hidden lg:flex items-center gap-9 text-[12px] uppercase tracking-[0.2em] font-body">
+        <ul className="hidden lg:flex items-center gap-9 text-[12px] uppercase tracking-[0.2em] font-body font-medium">
           {links.map((l) => (
             <li key={l.id}>
               <a
                 href={`#${l.id}`}
-                className="relative text-foreground/75 hover:text-moss transition-colors after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-px after:w-0 after:bg-moss after:transition-all hover:after:w-full"
+                className="relative text-foreground hover:text-moss transition-colors after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-px after:w-0 after:bg-moss after:transition-all hover:after:w-full drop-shadow-sm"
               >
                 {l.label}
               </a>
@@ -47,7 +47,9 @@ export function Navbar() {
           ))}
         </ul>
         <a
-          href="#contato"
+          href="https://wa.me/5531971345930?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento."
+          target="_blank"
+          rel="noopener noreferrer"
           className="hidden lg:inline-flex items-center px-5 py-2.5 bg-moss text-cream text-xs uppercase tracking-[0.2em] hover:bg-terracotta transition-all"
         >
           Pedir Orçamento
@@ -76,7 +78,9 @@ export function Navbar() {
             ))}
             <li>
               <a
-                href="#contato"
+                href="https://wa.me/5531971345930?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento."
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setOpen(false)}
                 className="block mt-2 text-center bg-moss text-cream py-3 uppercase tracking-[0.2em] text-xs"
               >

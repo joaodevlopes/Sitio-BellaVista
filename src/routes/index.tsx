@@ -11,6 +11,7 @@ import { Faq } from "@/components/Faq";
 import { Contact } from "@/components/Contact";
 import { Location } from "@/components/Location";
 import { Footer } from "@/components/Footer";
+import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -48,6 +49,7 @@ function Index() {
         <Location />
       </main>
       <Footer />
+      <FloatingWhatsApp />
       <Toaster richColors position="top-center" />
     </div>
   );

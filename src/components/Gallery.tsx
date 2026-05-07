@@ -18,12 +18,12 @@ export function Gallery() {
   const [open, setOpen] = useState<number | null>(null);
 
   return (
-    <section id="galeria" className="relative py-32 lg:py-44 border-t border-border">
+    <section id="galeria" className="relative py-20 lg:py-44 border-t border-border">
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
         <div className="flex items-end justify-between flex-wrap gap-6 mb-16">
           <div>
             <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-4">Galeria</p>
-            <h2 className="font-display text-5xl lg:text-7xl leading-none">
+            <h2 className="font-display text-4xl sm:text-5xl lg:text-7xl leading-none mt-2">
               Memórias
               <br />
               <em className="text-moss">ao ar livre.</em>

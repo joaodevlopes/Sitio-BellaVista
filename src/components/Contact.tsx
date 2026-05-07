@@ -19,7 +19,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { toast } from "sonner";
 
-const PHONE = "5511990001234"; // wa.me number
+const PHONE = "5531971345930"; // wa.me number
 
 const schema = z.object({
   name: z.string().trim().min(2, "Informe seu nome").max(80),
@@ -55,7 +55,7 @@ export function Contact() {
   };
 
   return (
-    <section id="contato" className="relative py-32 lg:py-40 bg-secondary/40 border-t border-border">
+    <section id="contato" className="relative py-20 lg:py-40 bg-secondary/40 border-t border-border">
       <div className="mx-auto max-w-5xl px-6 lg:px-12 grid lg:grid-cols-12 gap-12 items-start">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -65,7 +65,7 @@ export function Contact() {
           className="lg:col-span-5"
         >
           <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-4">Contato</p>
-          <h2 className="font-display text-5xl lg:text-6xl leading-none mb-6">
+          <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-none mb-6 mt-2">
             Vamos
             <br />
             <em className="text-moss">conversar?</em>
