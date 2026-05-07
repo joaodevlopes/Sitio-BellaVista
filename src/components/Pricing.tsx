@@ -36,11 +36,11 @@ const plans = [
 
 export function Pricing() {
   return (
-    <section id="precos" className="relative py-20 lg:py-44 border-t border-border">
+    <section id="precos" className="relative py-16 lg:py-44 border-t border-border">
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
-        <div className="max-w-2xl mb-20">
-          <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-4">Pacotes</p>
-          <h2 className="font-display text-4xl sm:text-5xl lg:text-7xl leading-none mt-2">
+        <div className="max-w-2xl mb-12 lg:mb-20">
+          <p className="text-terracotta text-[10px] sm:text-xs uppercase tracking-[0.4em] mb-2 sm:mb-4">Pacotes</p>
+          <h2 className="font-display text-3xl sm:text-5xl lg:text-7xl leading-tight sm:leading-none mt-1 sm:mt-2">
             Experiências
             <br />
             <em className="text-moss">sob medida.</em>

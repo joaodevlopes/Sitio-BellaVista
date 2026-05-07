@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative h-screen min-h-[680px] w-full overflow-hidden flex items-end"
+      className="relative h-screen min-h-[600px] sm:min-h-[680px] w-full overflow-hidden flex items-center sm:items-end"
     >
       <motion.img
         src={hero}
@@ -18,14 +18,14 @@ export function Hero() {
         animate={{ scale: 1 }}
         transition={{ duration: 2.2, ease: [0.22, 1, 0.36, 1] }}
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-background/30 via-background/10 to-background" />
+      <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/20 to-background" />
 
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-6 lg:px-12 pb-20 lg:pb-28">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-6 lg:px-12 pt-24 pb-12 sm:pb-20 lg:pb-28 flex flex-col justify-center sm:justify-end h-full">
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="text-terracotta text-xs uppercase tracking-[0.4em] mb-6 font-medium"
+          className="text-terracotta text-[10px] sm:text-xs uppercase tracking-[0.4em] mb-4 sm:mb-6 font-medium"
         >
           Sítio · Eventos · Natureza
         </motion.p>
@@ -33,7 +33,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.1, delay: 0.55, ease: [0.22, 1, 0.36, 1] }}
-          className="font-display text-[10vw] leading-[1] sm:text-[8vw] lg:text-[6.8rem] text-foreground"
+          className="font-display text-5xl sm:text-[8vw] lg:text-[6.8rem] leading-[1.1] sm:leading-[1] text-foreground"
         >
           Celebre momentos <br />
           <em className="font-normal text-moss">inesquecíveis</em><br className="sm:hidden" /> em meio à natureza

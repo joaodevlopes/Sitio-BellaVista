@@ -31,8 +31,8 @@ const faqs = [
 
 export function Faq() {
   return (
-    <section id="faq" className="relative py-20 lg:py-44 border-t border-border">
-      <div className="mx-auto max-w-5xl px-6 lg:px-12 grid lg:grid-cols-12 gap-12">
+    <section id="faq" className="relative py-16 lg:py-44 border-t border-border">
+      <div className="mx-auto max-w-5xl px-6 lg:px-12 grid lg:grid-cols-12 gap-8 lg:gap-12">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -40,8 +40,8 @@ export function Faq() {
           transition={{ duration: 0.7 }}
           className="lg:col-span-5"
         >
-          <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-4">Dúvidas</p>
-          <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-none mt-2">
+          <p className="text-terracotta text-[10px] sm:text-xs uppercase tracking-[0.4em] mb-2 sm:mb-4">Dúvidas</p>
+          <h2 className="font-display text-3xl sm:text-5xl lg:text-6xl leading-tight sm:leading-none mt-1 sm:mt-2">
             Antes de
             <br />
             <em className="text-moss">reservar.</em>

@@ -57,13 +57,13 @@ export function Spaces() {
   return (
     <section id="espacos" ref={ref} className="relative h-[400vh] bg-secondary/40">
       <div className="sticky top-0 h-screen overflow-x-hidden flex flex-col justify-center lg:justify-center">
-        <div className="mx-auto max-w-7xl w-full px-6 lg:px-12 mb-8 mt-20 lg:mt-0">
+        <div className="mx-auto max-w-7xl w-full px-6 lg:px-12 mb-6 sm:mb-8 mt-16 sm:mt-20 lg:mt-0">
           <div className="flex items-end justify-between flex-wrap gap-4">
             <div>
-              <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-4">
+              <p className="text-terracotta text-[10px] sm:text-xs uppercase tracking-[0.4em] mb-2 sm:mb-4">
                 Nossos espaços
               </p>
-              <h2 className="font-display text-4xl sm:text-5xl lg:text-7xl leading-[1.1] mt-2">
+              <h2 className="font-display text-3xl sm:text-5xl lg:text-7xl leading-[1.2] sm:leading-[1.1] mt-1 sm:mt-2">
                 Quatro ambientes,
                 <br />
                 <em className="text-moss">uma só</em> história.

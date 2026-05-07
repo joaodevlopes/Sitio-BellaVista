@@ -55,8 +55,8 @@ export function Contact() {
   };
 
   return (
-    <section id="contato" className="relative py-20 lg:py-40 bg-secondary/40 border-t border-border">
-      <div className="mx-auto max-w-5xl px-6 lg:px-12 grid lg:grid-cols-12 gap-12 items-start">
+    <section id="contato" className="relative py-16 lg:py-40 bg-secondary/40 border-t border-border">
+      <div className="mx-auto max-w-5xl px-6 lg:px-12 grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -64,13 +64,13 @@ export function Contact() {
           transition={{ duration: 0.7 }}
           className="lg:col-span-5"
         >
-          <p className="text-terracotta text-xs uppercase tracking-[0.4em] mb-4">Contato</p>
-          <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-none mb-6 mt-2">
+          <p className="text-terracotta text-[10px] sm:text-xs uppercase tracking-[0.4em] mb-2 sm:mb-4">Contato</p>
+          <h2 className="font-display text-3xl sm:text-5xl lg:text-6xl leading-tight sm:leading-none mb-4 sm:mb-6 mt-1 sm:mt-2">
             Vamos
             <br />
             <em className="text-moss">conversar?</em>
           </h2>
-          <p className="text-foreground/70 leading-relaxed">
+          <p className="text-foreground/70 text-sm sm:text-base leading-relaxed">
             Conte um pouco sobre o seu evento. Em poucos minutos retornamos pelo
             WhatsApp com uma proposta personalizada.
           </p>
