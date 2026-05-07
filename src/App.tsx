@@ -1,0 +1,36 @@
+import { Toaster } from "@/components/ui/sonner";
+import { SmoothScroll } from "@/components/SmoothScroll";
+import { Navbar } from "@/components/Navbar";
+import { Hero } from "@/components/Hero";
+import { About } from "@/components/About";
+import { Spaces } from "@/components/Spaces";
+import { Gallery } from "@/components/Gallery";
+import { Pricing } from "@/components/Pricing";
+import { Faq } from "@/components/Faq";
+import { Contact } from "@/components/Contact";
+import { Location } from "@/components/Location";
+import { Footer } from "@/components/Footer";
+import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
+import "./styles.css";
+
+export default function App() {
+  return (
+    <div className="min-h-screen bg-background text-foreground">
+      <SmoothScroll />
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Spaces />
+        <Gallery />
+        <Pricing />
+        <Faq />
+        <Contact />
+        <Location />
+      </main>
+      <Footer />
+      <FloatingWhatsApp />
+      <Toaster richColors position="top-center" />
+    </div>
+  );
+}
